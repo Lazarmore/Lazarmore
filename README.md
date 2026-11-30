@@ -20,10 +20,6 @@
 
 ### 🐎 About Me
 
-<table>
-<tr>
-<td width="56%" valign="top">
-
 ```ts
 const filip: Builder = {
   name: "Filip Lazar",
@@ -49,9 +45,6 @@ const filip: Builder = {
 };
 ```
 
-</td>
-<td width="44%" valign="top">
-
 **🧭 Product**<br/>
 I start from people, not features: who it is for, what the first 7 days feel like, and what "ready to launch" means. Then I write it down as a spec, set the scope, score it and ship it.
 
@@ -63,10 +56,6 @@ I build with **Claude Code** every day: agents with `CLAUDE.md` / `AGENTS.md` co
 
 **🏃 Community**<br/>
 Founder of **Rodeo Club** in Kosice: run club, events, apparel and a growing brand.
-
-</td>
-</tr>
-</table>
 
 ---
 
