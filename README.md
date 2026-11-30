@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Filip Lázar — ASCII horse banner"/>
+<img src="./assets/banner.svg" width="100%" alt="Filip Lazar — ASCII horse banner"/>
 
 <a href="https://github.com/Lazarmore">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=E6E6E6&center=true&vCenter=true&width=620&lines=IT+%40+Deutsche+Telekom+IT+Solutions;Founder+of+Rodeo+Club+%F0%9F%90%8E;Building+with+AI+%E2%80%94+2nd+place+hackathon;Linux+%C2%B7+Networks+%C2%B7+Databases+%C2%B7+Automation" alt="typing intro"/>
