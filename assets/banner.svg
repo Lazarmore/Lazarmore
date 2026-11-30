@@ -53,11 +53,11 @@
 <text class="h" x="548.8" y="589.4" textLength="396.0" lengthAdjust="spacingAndGlyphs" style="animation-delay:1.84s" xml:space="preserve">                                             !##BG####!</text>
 <text class="h" x="548.8" y="602.6" textLength="396.0" lengthAdjust="spacingAndGlyphs" style="animation-delay:1.89s" xml:space="preserve">                                             .!J5Y5YPP!</text>
 <text class="t" x="70" y="90" style="font-size:13px;font-weight:700;letter-spacing:4px;fill:#8b8f98;animation-delay:0.2s">RIDE THE CODE</text>
-<text class="t" x="70" y="330" style="font-size:52px;font-weight:800;letter-spacing:1px;fill:#f2f2f2;animation-delay:0.6s">FILIP LÁZAR</text>
-<text class="t" x="72" y="372" style="font-size:16px;fill:#c9ccd2;animation-delay:1.0s">IT @ Deutsche Telekom IT Solutions Slovakia</text>
-<text class="t" x="72" y="398" style="font-size:16px;fill:#c9ccd2;animation-delay:1.2s">Founder · Rodeo Club   ·   AI builder   ·   Košice, SK</text>
+<text class="t" x="70" y="330" style="font-size:52px;font-weight:800;letter-spacing:1px;fill:#f2f2f2;animation-delay:0.6s">FILIP LAZAR</text>
+<text class="t" x="72" y="372" style="font-size:16px;fill:#c9ccd2;animation-delay:1.0s">Product Builder  ·  IT Engineer  ·  AI-native Developer</text>
+<text class="t" x="72" y="398" style="font-size:16px;fill:#c9ccd2;animation-delay:1.2s">Deutsche Telekom IT Solutions  ·  Founder, Rodeo Club  ·  Kosice, SK</text>
 <text class="t" x="72" y="462" style="font-size:14px;font-weight:700;fill:#e6e6e6;animation-delay:1.6s">lazar (noun)</text>
-<text class="t" x="72" y="488" style="font-size:14px;fill:#8b8f98;animation-delay:1.8s">one who keeps moving — runs the miles, ships the builds,</text>
-<text class="t" x="72" y="510" style="font-size:14px;fill:#8b8f98;animation-delay:2.0s">and never rides the same route twice.</text>
-<text class="t" x="72" y="560" style="font-size:14px;fill:#e6e6e6;font-family:Consolas,monospace;animation-delay:2.2s">$ keep --moving <tspan class="cur">█</tspan></text>
+<text class="t" x="72" y="488" style="font-size:14px;fill:#8b8f98;animation-delay:1.8s">one who turns ideas into shipped products: idea, spec,</text>
+<text class="t" x="72" y="510" style="font-size:14px;fill:#8b8f98;animation-delay:2.0s">code, launch. Then runs a 10K to plan the next one.</text>
+<text class="t" x="72" y="560" style="font-size:14px;fill:#e6e6e6;font-family:Consolas,monospace;animation-delay:2.2s">$ claude &quot;ship it&quot; <tspan class="cur">█</tspan></text>
 </svg>
