@@ -215,16 +215,6 @@ Orders, clients, invoices, stock, reports, sales charts and AI recommendations i
   <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%"/>
   <img src="https://streak-stats.demolab.com?user=Lazarmore&theme=github-dark-blue&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" width="49%" alt="streak"/>
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lazarmore&bg_color=0d1117&color=e6e6e6&line=ffffff&point=8b8f98&area=true&area_color=ffffff&hide_border=true&custom_title=Lazarmore%20contribution%20graph" width="98%" alt="activity graph"/>
-</p>
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Lazarmore&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
-</p>
-
 ---
 
 ### 🤝 Connect
