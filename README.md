@@ -124,7 +124,6 @@ const filip = {
 | 🤖 | **Hmm.** | On-screen AI buddy that teaches software *inside* the program — DaVinci Resolve, Packet Tracer and more. 🥈 2nd place, AI in Education hackathon |
 | 🐎 | **Rodeo Club platform** | Web, e-shop and community platform behind [rodeoclub.eu](https://rodeoclub.eu) |
 | 🔎 | **Website Health Detective — Lumina** | A tool for checking the health of websites |
-| 🌐 | **BGP Lab** | Multi-AS BGP topology (PE / P / CE routers) built in GNS3 |
 
 ---
 
